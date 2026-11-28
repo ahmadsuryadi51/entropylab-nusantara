@@ -1,0 +1,4 @@
+source,edition,page,phase,P_kPa,T_C,v_m3_kg,s_kJ_kgK,sfg_kJ_kgK
+Cengel Boles Example 7-3,5,341,superheated,140,20,0.16544,1.0624,
+Cengel Boles Example 7-3,5,341,saturated_liquid,100,,0.0007259,0.07188,0.87995
+Cengel Boles Example 7-3,5,341,saturated_vapor,100,,0.19254,0.95183,
